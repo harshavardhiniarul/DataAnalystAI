@@ -1,0 +1,6 @@
+{
+  "name": "DataMind AI",
+  "description": "Your Data. Your Questions. Intelligent Answers. An AI-powered data analyst platform for uploading datasets, running verified statistical analysis, generating interactive visualizations, cleaning data, and exporting PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
