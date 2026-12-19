@@ -75,3 +75,86 @@ Area Charts
 Scatter Plots
 
 Histograms
+💡 5. Automated AI Insights
+
+Identify important trends.
+
+Detect potential outliers.
+
+Analyze correlations.
+
+Identify high- and low-performing categories.
+
+Generate actionable recommendations.
+
+🧹 6. AI-Assisted Data Cleaning
+
+Detect missing values.
+
+Identify duplicate records.
+
+Find inconsistent data formats.
+
+Suggest data-cleaning methods.
+
+Preview changes before applying them.
+
+Export cleaned datasets.
+
+📑 7. Automated Report Generation
+
+Generate analytical reports containing:
+
+Dataset overview.
+
+Statistical summaries.
+
+Data quality analysis.
+
+Visualizations.
+
+Key findings.
+
+AI-generated recommendations.
+
+🛠️ Technology Stack
+
+Technology
+
+Purpose
+
+React
+
+Frontend development
+
+TypeScript
+
+Type-safe development
+
+Tailwind CSS
+
+UI styling
+
+Google Gemini API
+
+AI-powered analysis
+
+Recharts
+
+Data visualization
+
+PapaParse
+
+CSV processing
+
+SheetJS
+
+Excel processing
+
+Node.js
+
+Backend services
+
+Lucide React
+
+Icons
