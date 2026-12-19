@@ -2,7 +2,7 @@
 
 ### Your Data. Your Questions. Intelligent Answers.
 
-🚀 **Live Demo:** https://datamind-ai-9075.ai.studio/
+🚀 **Live Demo:** https://datamind-ai-9075.ai.studio
 
 ---
 
@@ -107,7 +107,7 @@ Users can interact with the AI agent using questions such as:
 
 **Try DataMind AI here:**
 
-https://datamind-ai-9075.ai.studio/
+https://datamind-ai-9075.ai.studio
 
 ---
 
