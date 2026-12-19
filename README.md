@@ -158,3 +158,97 @@ Backend services
 Lucide React
 
 Icons
+
+⚙️ How It Works
+
+Upload: Upload a CSV or Excel dataset.
+
+Process: Validate and process the uploaded data.
+
+Analyze: Calculate statistics and identify patterns.
+
+Understand: AI interprets the dataset and user questions.
+
+Generate: Produce insights, explanations, and visualizations.
+
+Explore: Ask follow-up questions through AI chat.
+
+Export: Download cleaned datasets and analytical reports.
+
+🎯 Project Objectives
+
+Simplify data analysis through Generative AI.
+
+Make data analytics accessible to non-technical users.
+
+Reduce manual exploratory data analysis.
+
+Enable natural-language interaction with datasets.
+
+Transform raw data into actionable insights.
+
+Demonstrate practical applications of AI in data science.
+
+🔮 Future Enhancements
+
+SQL database connectivity.
+
+Real-time data analysis.
+
+Predictive analytics and forecasting.
+
+Advanced machine learning integration.
+
+Automated anomaly detection.
+
+Multi-dataset comparison.
+
+Voice-based data querying.
+
+Cloud-based dataset management.
+
+🔐 Data Security
+
+Secure API key management.
+
+File validation and upload restrictions.
+
+User-controlled data cleaning.
+
+Protection against arbitrary AI-generated code execution.
+
+Avoid unnecessary transmission of sensitive dataset information.
+
+👩‍💻 Project Information
+
+Category
+
+Details
+
+Project Name
+
+DataMind AI
+
+Domain
+
+Artificial Intelligence & Data Science
+
+Category
+
+Generative AI
+
+Project Type
+
+AI Data Analyst Agent
+
+AI Model
+
+Google Gemini
+
+❤️ Acknowledgement
+
+Developed as an AI and Data Science project to explore the practical applications of Generative AI in data analytics and intelligent decision-making.
+
+⭐ Turning Data into Intelligence with DataMind AI!
+
+If you find this project interesting, consider giving this repository a star.
